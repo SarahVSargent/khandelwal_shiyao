@@ -1,5 +1,5 @@
 # Symmetric-Truss-Geometry-Data
-This repository contains the numerical data required to reproduce the optimization results for the four primary structural examples presented in the paper. The data structure is designed to preserve the geometric, topological, and symmetry properties of each truss system.
+This repository contains the numerical data required to reproduce the optimization results for the four primary structural examples presented in the paper titled "Group-Theoretic Approaches to Optimizing Discrete Symmetric Structures: Eigenmode Classification and Tracking" by Shiyao Sun and Kapil Khandelwal. The data structure is designed to preserve the geometric, connectivity, and symmetry properties of each truss system.
 
 ## 1. File Inventory
 
@@ -24,7 +24,7 @@ Defines the spatial coordinates of the truss nodes.
 * **Columns:** Represents $[x, y, z]$ coordinates.
 
 ### `conn` (Matrix: $n_{elements} \times 2$)
-Defines the connectivity (topology) of the truss elements.
+Defines the connectivity of the truss elements.
 * **Structure:** The $m^{th}$ row contains a pair of node indices $[n_1, n_2]$.
 * **Logic:** This indicates that the $m^{th}$ element is created by connecting node $n_1$ and node $n_2$.
 
