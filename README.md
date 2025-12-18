@@ -1,0 +1,1 @@
+# Symmetric-Truss-Geometry-Data
