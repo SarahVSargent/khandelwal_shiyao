@@ -1,5 +1,5 @@
 # Symmetric-Truss-Geometry-Data
-This repository contains the numerical data required to reproduce the optimization results for the four primary structural examples presented in the paper titled "Group-Theoretic Approaches to Optimizing Discrete Symmetric Structures: Eigenmode Classification and Tracking" by Shiyao Sun and Kapil Khandelwal. The data structure is designed to preserve the geometric, connectivity, and symmetry properties of each truss system.
+This repository contains the numerical data required to reproduce the optimization results for the four primary structural examples presented in the paper titled "Group-Theoretic Approaches to Optimizing Discrete Symmetric Structures: Simple/Multiple Eigenmode Classification and Tracking" by Shiyao Sun and Kapil Khandelwal. The data structure is designed to preserve the geometric, connectivity, and symmetry properties of each truss system.
 
 ## 1. File Inventory
 
@@ -7,7 +7,7 @@ The following `.mat` files are provided in the dataset:
 
 | File Name | Structural Example | Symmetry Group |
 | :--- | :--- | :--- |
-| `TrussDome_Data.mat` | Truss Dome | Dihedral ($C_nv$) |
+| `TrussDome_Data.mat` | Truss Dome | Dihedral ($C_{nv}$) |
 | `SierpińskiTetrahedralTruss_Data.mat` | Sierpiński Tetrahedral Truss | Tetrahedral ($T_d$) |
 | `OctahedralTilingTruss_Data.mat` | Octahedral Tiling Truss | Octahedral ($O_h$) |
 | `IcosidodecahedralTruss_Data.mat` | Icosi-dodecahedral Truss | Icosahedral ($I_h$) |
@@ -19,7 +19,7 @@ The following `.mat` files are provided in the dataset:
 Each `.mat` file contains four core variables that define the truss geometry, boundary conditions, and symmetric design variables.
 
 ### `coord` (Matrix: $n_{nodes} \times 3$)
-Defines the spatial coordinates of the truss nodes.
+Defines the spatial coordinates of the truss nodes. The length unit is $cm$.
 * **Structure:** The $n^{th}$ row corresponds to the coordinates of the node labeled $n$.
 * **Columns:** Represents $[x, y, z]$ coordinates.
 
